@@ -12,10 +12,14 @@ I've based the prototype on https://html5boilerplate.com, and added jQuery, Font
 ## Still needed:
 * Make datepicker work on day/month/year set of `<select>` elements
 * Refine styling in general for consistency
-* Implement all error handling (styling & DOM are there)
+* Implement all error handling (styling & DOM are there... probably something out there worth using?)
 * add accessible color picker for `input[type='color']`
 * add search icon to `input[type='search']` fields (?)
 * add password strength indicator DOM & styling
 * add a way to show value changes to `input[type='range']`
 * add optional & smart live JS syntax validation & errors for `email, color, number, tel`
 * indicate required fields
+* reduce the amount of custom classes needed in-general (probably by making the JS & LESS smarter)
+* consider the UX of a datepicker on `input[type='week']`, `input[type='time']`, `input[type='datetime']` and `input[type='datetime-local']`
+* TIME picker (?)
+* collaborate!
