@@ -24,4 +24,5 @@ I'm using several bits of UX research to design & build this beast:
 ## Needs:
 *** Community opinions, collaboration and feedback on improving current DOM & Style SPECIFICALLY FOR ACCESSIBILITY**
 
-See the "Issues" at https://github.com/TheSwedishChef/accessible-form-css/issues
+See the "Issues" https://github.com/TheSwedishChef/accessible-form-css/issues
+and the "Projects" https://github.com/TheSwedishChef/accessible-form-css/projects
