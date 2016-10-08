@@ -1,7 +1,7 @@
 # Welcome to the accessible-form-css wiki!
 
 ## Still needed:
-* Make datepicker work on day/month/year set of <select> elements
+* Make datepicker work on day/month/year set of `<select>` elements
 * Refine styling in general for consistency
 * Implement all error handling (styling & DOM are there)
 * add accessible color picker for input[type='color']
