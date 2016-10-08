@@ -22,4 +22,5 @@ I've based the prototype on https://html5boilerplate.com, and added jQuery, Font
 * reduce the amount of custom classes needed in-general (probably by making the JS & LESS smarter)
 * consider the UX of a datepicker on `input[type='week']`, `input[type='time']`, `input[type='datetime']` and `input[type='datetime-local']`
 * TIME picker (?)
+* Eventually, add a `<form>` level `.af-dark` class to augment the default 'light' design for a dark web page background color (like LAST thing)
 * collaborate!
